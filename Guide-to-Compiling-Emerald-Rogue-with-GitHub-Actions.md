@@ -39,10 +39,10 @@ Navigate to the "actions" tab of your GitHub and select the "compile" workflow o
 If the workflow fails you can select the failed attempt, then select build on the sidebar under jobs or above the error code to show the logs (image 7).
 <img alt="7" src="https://github.com/user-attachments/assets/07f459d9-ba40-4c7a-9155-4c5724e854ea" />
 
- If you search for "error" you can quickly locate what went wrong (image 8). If the error is related to quickmaps (as in image 8) view the mocha patch asterisks.
+If you search for "error" you can quickly locate what went wrong (image 8). If the error is related to quickmaps (as in image 8) view the mocha patch asterisks.
 <img alt="8" src="https://github.com/user-attachments/assets/8ea22fd9-0360-4498-9cd8-5be789dfe8a4" />
 
 ## Footnotes
-1 the expansion dev branch of Abbie's repo contains the fixes she was working on but had not compiled into a released patch at the time she stepped away from the project, the version number it uses is technically 2.0.2 and will appear as such in game.  
+1. The expansion dev branch of Abbie's repo contains the fixes she was working on but had not compiled into a released patch at the time she stepped away from the project, the version number it uses is technically 2.0.2 and will appear as such in game.  
 
-2 the quick maps added by the mocha patch (e.g data/maps/Rogue_Route_QuickMap0) cause the workflow to throw an error and fail. If working from the mocha patch go to the quick map folders and create a copy of the "scripts.json" file in each folder and replace the extension of the copy with .pory ("scripts.pory").
+2. The quick maps added by the mocha patch (e.g data/maps/Rogue_Route_QuickMap0) cause the workflow to throw an error and fail. If working from the mocha patch go to the quick map folders and create a copy of the "scripts.json" file in each folder and replace the extension of the copy with .pory ("scripts.pory").
