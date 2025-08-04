@@ -5,7 +5,7 @@ For information or tutorials not specific to emerald rogue's mechanics, e.g. map
 
 ## 1. Select the repository of the patch you want to work from (and make a GitHub account if you don't have one)
 2.0.1*: <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion-dev>  
-2.0.2 - mocha**: <https://github.com/DepressoMocha/emerogue>  
+2.0.2 (mocha)**: <https://github.com/DepressoMocha/emerogue>  
 The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you.
 
 
