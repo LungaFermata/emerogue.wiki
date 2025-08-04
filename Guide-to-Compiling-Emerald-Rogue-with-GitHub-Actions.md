@@ -35,7 +35,7 @@ Navigate to the "actions" tab of your GitHub and select the "compile" workflow o
 If the workflow fails you can select the failed attempt, then select build on the sidebar under jobs or above the error code to show the logs (image 7).
 <img width="1216" height="650" alt="7" src="https://github.com/user-attachments/assets/0a8d0fc7-09bb-4a57-b33c-c31174281dff" />
  If you search for "error" you can quickly locate what went wrong (image 8). If the error is related to quickmaps (as in image 8) view the mocha patch asterisks.
-<img width="2277" height="402" alt="8" src="https://github.com/user-attachments/assets/1b28aea7-3977-4f46-b03c-e58c9b20ae3d" />
+<img width="1061" height="402" alt="8" src="https://github.com/user-attachments/assets/8ea22fd9-0360-4498-9cd8-5be789dfe8a4" />
 
 
 *the expansion dev branch of Abbie's repo contains the fixes she was working on but had not compiled into a released patch at the time she stepped away from the project, the version number it uses is technically 2.0.2 and will appear as such in game.
