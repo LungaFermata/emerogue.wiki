@@ -31,6 +31,7 @@ For those new to GitHub this doesn't necessarily mean each file should be commut
 
 Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. Once it finishes you can download your custom version of the hack, ready to run (image 6).
 <img alt="6" src="https://github.com/user-attachments/assets/ca2898e4-5fb6-4709-83cb-7fcf1c93480a" />
+<img width="1777" height="512" alt="6_2" src="https://github.com/user-attachments/assets/cfc29778-1c16-49f4-89d8-cb78b6066520" />
 
 If the workflow fails you can select the failed attempt, then select build on the sidebar under jobs or above the error code to show the logs (image 7).
 <img alt="7" src="https://github.com/user-attachments/assets/07f459d9-ba40-4c7a-9155-4c5724e854ea" />
