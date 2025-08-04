@@ -12,7 +12,7 @@ The repository not only contains the source code you need, but is already indexe
 ## 2. Create a fork of the repository (Image 1)
 <img alt="1" src="https://github.com/user-attachments/assets/ccc2618f-e758-453e-94ac-3687438c6aaf" />
 
-This will give you your own version of the repository where you can freely make changes without effecting anyone else, though as alluded to earlier, you likely will be unable to search through it in the same way as the repo you just forked from, so keep it open in another tab. Make sure to enable actions in your new repository (Image 2).
+This will give you your own version of the repository where you can freely make changes without effecting anyone else, though as alluded to earlier, you likely will be unable to search through it in the same way as the repo you just forked from, so keep it open in another tab. Make sure to go to the actions tab (Image 2) and enable them.
 <img alt="2" src="https://github.com/user-attachments/assets/f0980fe1-a6aa-4d4c-8f2a-1d7c81368199" />
 
 ## 3.  Download GitHub Kraken or GitHub Desktop and a code editor of your choice
