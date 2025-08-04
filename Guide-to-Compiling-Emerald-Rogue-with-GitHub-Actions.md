@@ -28,7 +28,7 @@ Copy [Makefile](https://github.com/LungaFermata/emerogue/blob/main/Makefile) and
 Best practice is to try keep individual commits isolated to one thing, so that you can easily roll them back and others can easily merge the changes into their own repositories. Image 3 shows how you can do this after the fact in GitHub desktop.
 <img alt="3" src="https://github.com/user-attachments/assets/4bf00107-4afb-46c8-ba86-2747076b9e4f" />
 
-For those new to GitHub this doesn't necessarily mean each file should be commuted separately, instead changes should be grouped into commits based on what their goal is. e.g. in the next step, the Makefile and build.yml should ideally be in the same commit, as the goal of both changes is the same, and each change relies on the other. If you are using GitHub desktop, click the "push origin" button (image 4) when you are done.
+For those new to GitHub this doesn't necessarily mean each file should be commuted separately, instead changes should be grouped into commits based on what their goal is. e.g. the Makefile and build.yml should ideally be in the same commit, as the goal of both changes is the same, and each change relies on the other. Make sure to push your commits once you are finished, image 4 shows how to do so on GitHub Desktop.
 <img alt="4" src="https://github.com/user-attachments/assets/bedf6a81-3854-481d-9470-cf788679686a" />
 
 
