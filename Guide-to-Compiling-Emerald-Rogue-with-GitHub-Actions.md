@@ -9,6 +9,7 @@ The repository not only contains the source code you need, but is already indexe
 
 ## 2. Create a fork of the repository (Image 1)
 <img alt="1" src="https://github.com/user-attachments/assets/ccc2618f-e758-453e-94ac-3687438c6aaf" />
+
 This will give you your own version of the repository where you can freely make changes without effecting anyone else, though as alluded to earlier, you likely will be unable to search through it in the same way as the repo you just forked from, so keep it open in another tab. Make sure to enable actions in your new repository (Image 2).
 <img alt="2" src="https://github.com/user-attachments/assets/f0980fe1-a6aa-4d4c-8f2a-1d7c81368199" />
 
@@ -28,11 +29,14 @@ For those new to GitHub this doesn't necessarily mean each file should be commut
 
 ## 6. Run workflow, wait for it to complete, and download the emerogue artifact (Image 5)
 <img alt="5" src="https://github.com/user-attachments/assets/5c01a13b-afc4-44f9-a7ad-ca16029a0dd8" />
+
 Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. This tends to take ~5 minutes with tests disabled (which they are by default, this can be changed in the build.yml file). Once it finishes you can download your custom version of the hack, ready to run (image 6).
 <img alt="6" src="https://github.com/user-attachments/assets/ca2898e4-5fb6-4709-83cb-7fcf1c93480a" />
 <img width="1777" height="512" alt="6_2" src="https://github.com/user-attachments/assets/cfc29778-1c16-49f4-89d8-cb78b6066520" />
+
 If the workflow fails you can select the failed attempt, then select build on the sidebar under jobs or above the error code to show the logs (image 7).
 <img alt="7" src="https://github.com/user-attachments/assets/07f459d9-ba40-4c7a-9155-4c5724e854ea" />
+
  If you search for "error" you can quickly locate what went wrong (image 8). If the error is related to quickmaps (as in image 8) view the mocha patch asterisks.
 <img alt="8" src="https://github.com/user-attachments/assets/8ea22fd9-0360-4498-9cd8-5be789dfe8a4" />
 
