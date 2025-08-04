@@ -8,7 +8,7 @@ To follow this tutorial you will need a GitHub account, it is also recommended t
 ## 1. Select the repository of the patch you want to work from (and make a GitHub account if you don't have one)
 2.0.1<sup>1</sup>: <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion-dev>  
 2.0.2 (mocha)<sup>2</sup>: <https://github.com/DepressoMocha/emerogue>  
-The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you.
+The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you. And please check the footnote for your chosen branch.
 
 
 ## 2. Create a fork of the repository (Image 1)
