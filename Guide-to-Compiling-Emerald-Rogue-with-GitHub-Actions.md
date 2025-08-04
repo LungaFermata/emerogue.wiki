@@ -30,11 +30,12 @@ For those new to GitHub this doesn't necessarily mean each file should be commut
 
 
 ## 6. Run workflow, wait for it to complete, and download the emerogue artifact (Image 5)
-<img alt="5" src="https://github.com/user-attachments/assets/5c01a13b-afc4-44f9-a7ad-ca16029a0dd8" />
+<img alt="5" src="https://github.com/user-attachments/assets/b723779f-2d2f-40c1-a333-868e7c1fc53a" />
 
-Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. This tends to take 4-5 minutes with tests disabled (which they are by default, this can be changed in the build.yml file). Once it finishes you can download your custom version of the hack, ready to run (image 6).
-<img alt="6" src="https://github.com/user-attachments/assets/ca2898e4-5fb6-4709-83cb-7fcf1c93480a" />
-<img width="1777" height="512" alt="6_2" src="https://github.com/user-attachments/assets/cfc29778-1c16-49f4-89d8-cb78b6066520" />
+Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. This tends to take 4-5 minutes with tests disabled (which they are by default, this can be changed in the build.yml file). Once it finishes you can select the workflow and download your custom version of the hack, ready to run (image 6).
+<img alt="6" src="https://github.com/user-attachments/assets/695273b0-ae23-470a-a06e-53967d21070e" />
+
+
 
 If the workflow fails you can select the failed attempt, then select build on the sidebar under jobs or above the error code to show the logs (image 7).
 <img alt="7" src="https://github.com/user-attachments/assets/07f459d9-ba40-4c7a-9155-4c5724e854ea" />
