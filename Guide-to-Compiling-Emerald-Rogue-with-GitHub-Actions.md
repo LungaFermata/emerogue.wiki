@@ -4,8 +4,8 @@ If you wish to compile locally consult <https://github.com/Pokabbie/pokeemerald-
 For information or tutorials not specific to emerald rogue's mechanics, e.g. maps, music etc. [The Rom Hacking Hideout](https://github.com/rh-hideout/pokeemerald-expansion), [Team Aqua's tutorial series](https://www.pokecommunity.com/threads/announcing-a-gen-iii-romhacking-video-tutorial-series-for-beginners.475900/) and their discords are excellent resources, alongside the [PokeCommunity forums](https://www.pokecommunity.com/forums/decomps-disassemblies.436/). [Pret](https://github.com/pret/pokeemerald/) can be consulted for questions about decomps in general as opposed to rom hacking.
 
 ## 1. Select the repository of the patch you want to work from (and make a GitHub account if you don't have one)
-2.0.1*: <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion-dev>  
-2.0.2 (mocha)**: <https://github.com/DepressoMocha/emerogue>  
+2.0.1<sup>1</sup>: <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion-dev>  
+2.0.2 (mocha)<sup>2</sup>: <https://github.com/DepressoMocha/emerogue>  
 The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you.
 
 
@@ -43,6 +43,6 @@ If the workflow fails you can select the failed attempt, then select build on th
 <img alt="8" src="https://github.com/user-attachments/assets/8ea22fd9-0360-4498-9cd8-5be789dfe8a4" />
 
 ## Footnotes
-*the expansion dev branch of Abbie's repo contains the fixes she was working on but had not compiled into a released patch at the time she stepped away from the project, the version number it uses is technically 2.0.2 and will appear as such in game.  
+1 the expansion dev branch of Abbie's repo contains the fixes she was working on but had not compiled into a released patch at the time she stepped away from the project, the version number it uses is technically 2.0.2 and will appear as such in game.  
 
-**the quick maps added by the mocha patch (e.g data/maps/Rogue_Route_QuickMap0) cause the workflow to throw an error and fail. If working from the mocha patch go to the quick map folders and create a copy of the "scripts.json" file in each folder and replace the extension of the copy with .pory ("scripts.pory").
+2 the quick maps added by the mocha patch (e.g data/maps/Rogue_Route_QuickMap0) cause the workflow to throw an error and fail. If working from the mocha patch go to the quick map folders and create a copy of the "scripts.json" file in each folder and replace the extension of the copy with .pory ("scripts.pory").
