@@ -43,7 +43,7 @@ Navigate to the "actions" tab of your GitHub and select the "compile" workflow o
 If the workflow fails you can select the failed attempt, then select build on the sidebar under jobs or above the error code to show the logs (image 7).
 <img alt="7" src="https://github.com/user-attachments/assets/07f459d9-ba40-4c7a-9155-4c5724e854ea" />
 
-If you search for "error" you can quickly locate what went wrong (image 8). If the error is related to quickmaps (as in image 8) view the mocha patch asterisks.
+If you search for "error" you can quickly locate what went wrong (image 8). If the error is related to quickmaps (as in image 8) view footnote 2.
 <img alt="8" src="https://github.com/user-attachments/assets/8ea22fd9-0360-4498-9cd8-5be789dfe8a4" />
 
 ## Footnotes
