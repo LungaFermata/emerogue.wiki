@@ -35,7 +35,7 @@ For those new to GitHub this doesn't necessarily mean each file should be commut
 ## 6. Run workflow, wait for it to complete, and download the emerogue artifact (Image 5)
 <img alt="5" src="https://github.com/user-attachments/assets/b723779f-2d2f-40c1-a333-868e7c1fc53a" />
 
-Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. This tends to take 4-5 minutes with tests disabled (which they are by default, this can be changed in the build.yml file). Once it finishes you can select the workflow and download your custom version of the hack, ready to run (image 6).
+Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. This tends to take 4-5 minutes with tests disabled (which they are by default, this can be changed in the build.yml file). Once it finishes you can select the workflow and download your custom version of the hack, ready to run (image 6). The artifacts will expire after 1 day, but to be safe I do recommend deleting them manually after you have downloaded what you need.
 <img alt="6" src="https://github.com/user-attachments/assets/695273b0-ae23-470a-a06e-53967d21070e" />
 
 
