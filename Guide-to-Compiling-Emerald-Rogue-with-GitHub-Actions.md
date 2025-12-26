@@ -7,7 +7,7 @@ To follow this tutorial you will need a GitHub account, it is also recommended t
 
 ## 1. Select the repository of the patch you want to work from (and make a GitHub account if you don't have one)
 2.0.1<sup>[1](https://github.com/LungaFermata/emerogue/wiki/Guide-to-Compiling-Emerald-Rogue-with-GitHub-Actions#footnotes)</sup> : <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion-dev>  
-2.0.2 (mocha)<sup>[2](https://github.com/LungaFermata/emerogue/wiki/Guide-to-Compiling-Emerald-Rogue-with-GitHub-Actions#footnotes)</sup> : <https://github.com/DepressoMocha/emerogue>  
+2.0.2 (mocha) : <https://github.com/DepressoMocha/emerogue>  
 The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you.
 And please check the footnote for your chosen branch.
 
@@ -35,7 +35,7 @@ For those new to GitHub this doesn't necessarily mean each file should be commut
 ## 6. Run workflow, wait for it to complete, and download the emerogue artifact (Image 5)
 <img alt="5" src="https://github.com/user-attachments/assets/b723779f-2d2f-40c1-a333-868e7c1fc53a" />
 
-Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. This tends to take 4-5 minutes with tests disabled (which they are by default, this can be changed in the build.yml file). Once it finishes you can select the workflow and download your custom version of the hack, ready to run (image 6). The artifacts will expire after 1 day, but to be safe I do recommend deleting them manually after you have downloaded what you need.
+Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. You can toggle whether to; compile a debug version which allows you to press "start + R" to open a debug menu, run tests (this is currently non-functional), and whether to upload the artifact to github (leaving this off will not allow you to get the file necessary to play the patch). Once it finishes you can select the workflow and download your custom version of the hack, ready to run (image 6). The artifacts will expire after 1 day, but to be safe I do recommend deleting them manually after you have downloaded what you need.
 <img alt="6" src="https://github.com/user-attachments/assets/695273b0-ae23-470a-a06e-53967d21070e" />
 
 
@@ -43,10 +43,8 @@ Navigate to the "actions" tab of your GitHub and select the "compile" workflow o
 If the workflow fails you can select the failed attempt, then select build on the sidebar under jobs or above the error code to show the logs (image 7).
 <img alt="7" src="https://github.com/user-attachments/assets/07f459d9-ba40-4c7a-9155-4c5724e854ea" />
 
-If you search for "error" then look through the results from bottom to top you can quickly locate what went wrong (image 8). If the error is related to quickmaps (as in image 8) view footnote 2.
+If you search for "error" then look through the results from bottom to top you can quickly locate what went wrong (image 8).
 <img alt="8" src="https://github.com/user-attachments/assets/8ea22fd9-0360-4498-9cd8-5be789dfe8a4" />
 
 ## Footnotes
 1. The expansion dev branch of Abbie's repo contains the fixes she was working on but had not compiled into a released patch at the time she stepped away from the project, the version number it uses is technically 2.0.2 and will appear as such in game.  
-
-2. The quick maps added by the mocha patch (e.g data/maps/Rogue_Route_QuickMap0) cause the workflow to throw an error and fail. If working from the mocha patch go to the quick map folders and create a copy of the "scripts.json" file in each folder and replace the extension of the copy with .pory ("scripts.pory").
