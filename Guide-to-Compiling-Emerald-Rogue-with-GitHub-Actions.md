@@ -6,8 +6,9 @@ For information or tutorials not specific to emerald rogue's mechanics, e.g. map
 To follow this tutorial you will need a GitHub account, it is also recommended to get a desktop GitHub manager such as GitHub Kraken or GitHub Desktop and for larger changes or projects you may also want a code editor which has integration for these managers and extensions for any coding languages you will be working with e.g. VScode. You can bypass the work of this tutorial by forking this repository, which is almost identical to Mocha's patch but with return added to the moveset of most pokemon but if you are planning extensive changes I would recommend against it.
 
 ## 1. Select the repository of the patch you want to work from (and make a GitHub account if you don't have one)
-2.0.1<sup>[1](https://github.com/LungaFermata/emerogue/wiki/Guide-to-Compiling-Emerald-Rogue-with-GitHub-Actions#footnotes)</sup> : <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion-dev>  
-2.0.2 (mocha) : <https://github.com/DepressoMocha/emerogue>  
+2.X.X (under active development) : <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion-dev>  
+2.0.2 (mocha) : <https://github.com/DepressoMocha/emerogue>
+2.0.1<sup>[1](https://github.com/LungaFermata/emerogue/wiki/Guide-to-Compiling-Emerald-Rogue-with-GitHub-Actions#footnotes)</sup> : https://github.com/Fermatest/pokeemerald-rogue
 The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you.
 And please check the footnote for your chosen branch.
 
@@ -47,4 +48,4 @@ If you search for "error" then look through the results from bottom to top you c
 <img alt="8" src="https://github.com/user-attachments/assets/8ea22fd9-0360-4498-9cd8-5be789dfe8a4" />
 
 ## Footnotes
-1. The expansion dev branch of Abbie's repo contains the fixes she was working on but had not compiled into a released patch at the time she stepped away from the project, the version number it uses is technically 2.0.2 and will appear as such in game.  
+1. This repository is 2.0.1a + fixes abbie had developed before her hiatus, if you use this repository you can ignore step 4.
