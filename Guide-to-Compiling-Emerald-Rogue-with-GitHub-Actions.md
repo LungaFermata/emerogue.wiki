@@ -6,9 +6,9 @@ For information or tutorials not specific to emerald rogue's mechanics, e.g. map
 To follow this tutorial you will need a GitHub account, it is also recommended to get a desktop GitHub manager such as GitHub Kraken or GitHub Desktop and for larger changes or projects you may also want a code editor which has integration for these managers and extensions for any coding languages you will be working with e.g. VScode. You can bypass the work of this tutorial by forking this repository, which is almost identical to Mocha's patch but with return added to the moveset of most pokemon but if you are planning extensive changes I would recommend against it.
 
 ## 1. Select the repository of the patch you want to work from (and make a GitHub account if you don't have one)
-2.2.0  : <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion>
+Abbie's Release Version(EX)  : <https://github.com/Pokabbie/pokeemerald-rogue/tree/expansion>
 
-2.0.2 (mocha) : <https://github.com/DepressoMocha/emerogue>
+Mocha's patch : <https://github.com/DepressoMocha/emerogue>
 
 2.0.1<sup>[1](https://github.com/LungaFermata/emerogue/wiki/Guide-to-Compiling-Emerald-Rogue-with-GitHub-Actions#footnotes)</sup> : https://github.com/Fermatest/pokeemerald-rogue
 
