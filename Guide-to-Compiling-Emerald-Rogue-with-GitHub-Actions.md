@@ -26,7 +26,7 @@ This will give you your own version of the repository where you can freely make 
 This will help managing commits, multiple branches, and avoid running a GitHub action for every file change but if you are making small changes to small files the native GitHub in browser editor may work. If you are comfortable using the command line feel free to do so but this guide assumes minimal familiarity with GitHub.
 
 ## 4. Implement the workflow action
-Copy [Makefile](https://github.com/LungaFermata/emerogue/blob/main/Makefile) and [.github\workflows\build.yml](https://github.com/LungaFermata/emerogue/blob/main/.github/workflows/build.yml) from repository to your default branch, overwriting the files in the same location. The Makefile changes should be minimal, as it is only done to ensure it produces files of the same name which the GitHub action expects.
+Copy [.github\workflows\build.yml](https://github.com/LungaFermata/emerogue/blob/main/.github/workflows/build.yml) from repository to your default branch, overwriting the files in the same location. You may also have to make changes to the makefile if it uses a different name for the artifacts than abbie's.
 
 ## 5. Start making changes
 Best practice is to try keep individual commits isolated to one thing, so that you can easily roll them back and others can easily merge the changes into their own repositories. Image 3 shows how you can do this after the fact in GitHub desktop.
