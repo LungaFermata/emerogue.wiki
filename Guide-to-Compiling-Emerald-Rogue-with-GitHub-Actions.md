@@ -23,10 +23,13 @@ This will give you your own version of the repository where you can freely make 
 <img alt="2" src="https://github.com/user-attachments/assets/f0980fe1-a6aa-4d4c-8f2a-1d7c81368199" />
 
 ## 3.  Download GitHub Kraken or GitHub Desktop and a code editor of your choice
-This will help managing commits, multiple branches, and avoid running a GitHub action for every file change but if you are making small changes to small files the native GitHub in browser editor may work. If you are comfortable using the command line feel free to do so but this guide assumes minimal familiarity with GitHub.
+This will help managing commits, multiple branches, and avoid running a GitHub action for every file change but if you are making small changes to small files the native GitHub in browser editor may work.
+If you are comfortable using the command line feel free to do so but this guide assumes minimal familiarity with GitHub.
 
 ## 4. Implement the workflow action
-Copy [.github\workflows\compile.yml](https://github.com/LungaFermata/emerogue/blob/main/.github/workflows/compile.yml) from repository to your default branch. You may also have to make changes to the makefile if it uses a different name for the artifacts than abbie's.
+Copy [.github\workflows\compile.yml](https://github.com/LungaFermata/emerogue/blob/main/.github/workflows/compile.yml) from repository to your default branch. 
+The CI workflow will run every time you make changers and you may want to delete the other .yml file in that folder to remove it.
+If you are working from a fork that uses a different name for the compiled .gba file in the makefile (e.g. mochas patch) you will need to change the workflow and makefile so the file names match.
 
 ## 5. Start making changes
 Best practice is to try keep individual commits isolated to one thing, so that you can easily roll them back and others can easily merge the changes into their own repositories. Image 3 shows how you can do this after the fact in GitHub desktop.
