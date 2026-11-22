@@ -15,7 +15,7 @@ Mocha's patch : <https://github.com/DepressoMocha/emerogue>
 The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you. If you are using VScode you can also search for text across files in your local repository with CTRL + SHIFT + F.
 
 
-## 2. Create a fork of the repository (Image 1)
+## 2. Create a fork of the repository
 <img alt="1" src="https://github.com/user-attachments/assets/ccc2618f-e758-453e-94ac-3687438c6aaf" />
 
 This will give you your own version of the repository where you can freely make changes without effecting anyone else, though as alluded to earlier, you likely will be unable to search through it in the same way as the repo you just forked from, so keep it open in another tab. Make sure to go to the actions tab (Image 2) and enable them.
@@ -38,7 +38,7 @@ For those new to GitHub this doesn't necessarily mean each file should be commut
 <img alt="4" src="https://github.com/user-attachments/assets/bedf6a81-3854-481d-9470-cf788679686a" />
 
 
-## 6. Run workflow, wait for it to complete, and download the emerogue artifact (Image 5)
+## 6. Run workflow, wait for it to complete, and download the emerogue artifact
 <img alt="5" src="https://github.com/user-attachments/assets/b723779f-2d2f-40c1-a333-868e7c1fc53a" />
 
 Navigate to the "actions" tab of your GitHub and select the "compile" workflow on the right then click the "run workflow" button. You can toggle whether to; compile a debug version which allows you to press "start + R" to open a debug menu, run tests (this is currently non-functional), and whether to upload the artifact to github (leaving this off will not allow you to get the file necessary to play the patch). Once it finishes you can select the workflow and download your custom version of the hack, ready to run (image 6). The artifacts will expire after 1 day, but to be safe I do recommend deleting them manually after you have downloaded what you need.
