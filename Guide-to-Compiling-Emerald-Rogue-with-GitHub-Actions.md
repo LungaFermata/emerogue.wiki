@@ -12,8 +12,7 @@ Mocha's patch : <https://github.com/DepressoMocha/emerogue>
 
 2.0.1<sup>[1](https://github.com/LungaFermata/emerogue/wiki/Guide-to-Compiling-Emerald-Rogue-with-GitHub-Actions#footnotes)</sup> : https://github.com/Fermatest/pokeemerald-rogue
 
-The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you.
-And please check the footnote for your chosen branch.
+The repository not only contains the source code you need, but is already indexed by GitHub, meaning you can use the search bar at the top right to filter through the entire repository to find files and snippets of code of interest to you. If you are using VScode you can also search for text across files in your local repository with CTRL + SHIFT + F.
 
 
 ## 2. Create a fork of the repository (Image 1)
